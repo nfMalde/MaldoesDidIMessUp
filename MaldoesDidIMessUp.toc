@@ -1,0 +1,32 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: |cffff8a3dMaldö's|r Did I messed up?
+## Notes: Analyzes your recent fights and tells you who messed up. Ask "Did I mess up?" after a fight.
+## Notes-deDE: Analysiert die letzten Kämpfe und sagt dir, wer es verbockt hat. Frag nach dem Kampf "Hab ich's verbockt?".
+## Author: Maldö
+## Version: @project-version@
+## IconTexture: Interface\AddOns\MaldoesDidIMessUp\Media\dimu-icon
+## SavedVariables: MaldoesDidIMessUpDB
+## SavedVariablesPerCharacter: MaldoesDidIMessUpCharDB
+## AddonCompartmentFunc: MaldoesDidIMessUp_OnAddonCompartmentClick
+## X-Website: https://github.com/nfMalde/MaldoesDidIMessUp
+## X-License: GPL-3.0
+
+Core.lua
+Config.lua
+About.lua
+Locales\enUS.lua
+Locales\deDE.lua
+Data\Spells.lua
+Data\Roster.lua
+Pulls.lua
+Runs.lua
+Collector.lua
+Analysis\Rules.lua
+Analysis\Verdict.lua
+Chat\Cooldowns.lua
+Chat\Comm.lua
+Chat\Output.lua
+Chat\Triggers.lua
+Chat\Announce.lua
+Commands.lua
